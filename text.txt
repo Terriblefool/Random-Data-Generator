@@ -1,0 +1,23 @@
+random-data-generator/
+├── README.md
+├── Dockerfile
+├── .dockerignore
+├── .gitignore
+├── .pre-commit.yaml
+├── .editorconfig
+├── .env.example
+├── requirements.txt
+├── src/
+│   ├── main.py
+│   ├── api/
+│   │   └── v1/
+│   │       ├── init.py
+│   │       └── routes.py
+│   ├── services/
+│   │   ├── init.py
+│   │   └── generator.py
+│   └── core/
+│       ├── init.py
+│       └── config.py
+└── tests/
+    └── test_users.py
